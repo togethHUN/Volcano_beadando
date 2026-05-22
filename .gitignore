@@ -1,0 +1,5 @@
+/backend/node_modules
+/backend/access.log
+/backend/.env
+/backend/database.sqlite
+commits.txt
