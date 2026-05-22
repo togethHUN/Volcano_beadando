@@ -2,4 +2,5 @@
 /backend/access.log
 /backend/.env
 /backend/database.sqlite
+/frontend/node_modules
 commits.txt
