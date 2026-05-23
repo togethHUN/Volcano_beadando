@@ -10,7 +10,10 @@ describe('/api/researchers', () => {
         .post('/api/researchers')
         .set('Accept', 'application/json')
         .send({
-            name: 'Something'
+            full_name: 'Something',
+            specialization: 'Something',
+            affiliation: 'Something',
+            experience_years: 1
         })
         .expect('Content-Type', restype)
         .expect(201)
@@ -28,7 +31,7 @@ describe('/api/researchers', () => {
         .put('/api/researchers/1')
         .set('Accept', 'application/json')
         .send({
-            name: 'Another'
+            full_name: 'Something'
         })
         .expect('Content-Type', restype)
         .expect(200)

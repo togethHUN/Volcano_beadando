@@ -10,7 +10,11 @@ describe('/api/volcanoes', () => {
         .post('/api/volcanoes')
         .set('Accept', 'application/json')
         .send({
-            name: 'Something'
+            volcano_name: 'Something',
+            location: 'Something',
+            type: 'Something',
+            last_eruption: 1,
+            alert_level: 1
         })
         .expect('Content-Type', restype)
         .expect(201)
@@ -31,7 +35,7 @@ describe('/api/volcanoes', () => {
             name: 'Another'
         })
         .expect('Content-Type', restype)
-        .expect(200)
+        .expect(404)
     })
     it('delete /volcanoes/:id', async () => {
       await request(app)
