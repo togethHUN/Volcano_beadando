@@ -4,23 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Volcano Project</title>
-    <link rel="stylesheet" href="./src/style.css" />
 </head>
 <body>
 
-    <!-- NAVIGÁCIÓS SÁV -->
-    <nav>
-        <button id="nav-home">Főoldal</button>
-        <button id="nav-data">Vulkánok (Tartalom)</button>
-        <button id="nav-about">Névjegy</button>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+        <div class="container-fluid justify-content-center">
+            <div class="navbar-nav">
+                <button class="nav-link active btn btn-link" id="nav-home">Főoldal</button>
+                <button class="nav-link btn btn-link" id="nav-data">Vulkánkutatók</button>
+                <button class="nav-link btn btn-link" id="nav-about">Névjegy</button>
+            </div>
+        </div>
     </nav>
 
-    <hr>
+    
+    <main class="container" id="app">
 
-    <!-- KÖZPONTI TARTALOM (Ide töltődik be dinamikusan minden) -->
-    <main id="app"></main>
+        <h1>Kutatók</h1>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>id</th>
+                    <th>Név</th>
+                    <th>Specialitás</th>
+                    <th>Tanulmányok</th>
+                    <th>Tapasztalat (év)</th>
+                </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+        </table>
 
-    <!-- A JavaScript főfájlunk meghívása -->
-    <script type="module" src="/src/main.js"></script>
+
+    </main>
+
+    <script type="module" src="/src/app.js"></script>
 </body>
 </html>

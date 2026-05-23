@@ -6,8 +6,10 @@ import router from './routes/api.js'
 import db from './models/modrels.js' 
 import { UPLOAD_PATH } from './utils/paths.js'
 
-const app = express()
 
+const app = express()
+app.use(cors())
+app.use(express.json())
 
 
 app.get('/api/volcanoes', async (req, res) => {
@@ -37,8 +39,7 @@ var accessLogStream = fs.createWriteStream(logfile, { flags: 'a' })
 
 app.use('/images', express.static(UPLOAD_PATH))
 app.use(morgan('dev', { stream: accessLogStream }))
-app.use(cors())
-app.use(express.json())
+
 
 app.use('/api', router);
 
