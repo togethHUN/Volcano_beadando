@@ -7,7 +7,6 @@
 </head>
 <body>
 
-
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
         <div class="container-fluid justify-content-center">
             <div class="navbar-nav">
@@ -18,23 +17,46 @@
         </div>
     </nav>
 
-    
     <main class="container" id="app">
 
-        <h1>Kutatók</h1>
-        <table class="table table-striped">
-            <thead>
-                <tr>
-                    <th>id</th>
-                    <th>Név</th>
-                    <th>Specialitás</th>
-                    <th>Tanulmányok</th>
-                    <th>Tapasztalat (év)</th>
-                </tr>
-            </thead>
-            <tbody id="tbody"></tbody>
-        </table>
+        
+        <div id="home-content" class="p-5 mb-4 bg-light rounded-3 border">
+            <h1 class="display-5 fw-bold">Volcano Project</h1>
+            <p class="fs-4">Üdvözöljük a vulkánkutatók adminisztrációs felületén!</p>
+            <hr class="my-4">
+            <p>Ez az alkalmazás a vulkánkutatók adatainak nyilvántartására szolgál. A felső navigációs sáv menüpontjaival válthat a különböző nézetek között.</p>
+        </div>
 
+        
+        <div id="data-content" class="d-none">
+            <h1>Kutatók</h1>
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>id</th>
+                        <th>Név</th>
+                        <th>Specialitás</th>
+                        <th>Tanulmányok</th>
+                        <th>Tapasztalat (év)</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody"></tbody>
+            </table>
+        </div>
+
+        
+        <div id="about-content" class="d-none">
+            <div class="card mx-auto shadow" style="max-width: 500px;">
+                <div class="card-header bg-dark text-white">
+                    <h3 class="card-title mb-0 fs-5">Névjegy</h3>
+                </div>
+                <div class="card-body fs-5">
+                    <p><b>Készítette:</b> Tóth Gergely</p>
+                    <p><b>Osztály:</b> Szoft I/N</p>
+                    <p><b>Dátum:</b> 2026-05-24</p>
+                </div>
+            </div>
+        </div>
 
     </main>
 
