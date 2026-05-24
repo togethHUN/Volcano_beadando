@@ -8,7 +8,7 @@
 }
 
 #nav-about {
-    color: aqua
+    color: yellow
 }
 
 #home-content h1{
@@ -103,6 +103,6 @@ body {
 
 
 .navbar-nav #nav-about:hover {
-    background-color: aqua !important;
+    background-color: yellow !important;
     color: #000000 !important;
 }
