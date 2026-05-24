@@ -1,3 +1,17 @@
+/*
+* File: style.css
+* Author: Tóth Gergely
+* Copyright: 2026, Tóth Gergely
+* Group: Szoft I/N
+* Date: 2026-05-24
+* Github: https://github.com/togethHUN/
+* Licenc: MIT
+*/
+
+
+
+
+
 #nav-home {
     color: lightgreen;
      
@@ -57,7 +71,7 @@ body {
 
 
 #data-content .table td {
-    color: #4a2711 !important; /* Sötétbarna adatszövegek - tökéletesen olvasható, de nem fekete */
+    color: #4a2711 !important; 
     font-weight: 500;
 }
 

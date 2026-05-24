@@ -1,3 +1,18 @@
+/*
+* File: app.js
+* Author: Tóth Gergely
+* Copyright: 2026, Tóth Gergely
+* Group: Szoft I/N
+* Date: 2026-05-24
+* Github: https://github.com/togethHUN/
+* Licenc: MIT
+*/
+
+
+
+
+
+
 import * as bootstrap from 'bootstrap'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import './style.css'

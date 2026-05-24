@@ -1,3 +1,19 @@
+/*
+* File: app.js
+* Author: Tóth Gergely
+* Copyright: 2026, Tóth Gergely
+* Group: Szoft I/N
+* Date: 2026-05-24
+* Github: https://github.com/togethHUN/
+* Licenc: MIT
+*/
+
+
+
+
+
+
+
 import express from 'express'
 import morgan from 'morgan'
 import cors from 'cors'
