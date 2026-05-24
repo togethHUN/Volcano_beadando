@@ -1,0 +1,108 @@
+#nav-home {
+    color: lightgreen;
+     
+}
+
+#nav-data {
+    color: red
+}
+
+#nav-about {
+    color: aqua
+}
+
+#home-content h1{
+    color: red;
+}
+
+#home-content b{
+    color: brown;
+    padding-left: 7px;
+}
+
+#home-content p{
+    padding-left: 8px;
+}
+
+#home-content {
+    background-color: #fffaf5 !important; 
+    border: 3px solid #d8ccc5 !important; 
+    box-shadow: 0 4px 15px rgba(211, 84, 0, 0.15); 
+}
+
+body {
+    background-color: rgb(247, 243, 242);
+}
+
+#data-content h1 {
+    color: #422b1e; 
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#data-content .table thead th{
+    color: white;
+    background-color: #422b1e;
+    
+}
+
+#data-content .table {
+    background-color: #ffe0b2 !important; 
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #fff3e0;
+}
+
+
+#data-content .table td {
+    color: #4a2711 !important; /* Sötétbarna adatszövegek - tökéletesen olvasható, de nem fekete */
+    font-weight: 500;
+}
+
+
+#data-content .table tbody tr:nth-child(odd) td {
+    background-color: #fff3e0 !important;
+    color: #4a2711 !important;
+    padding: 12px;
+    border-top: 1px solid #b1aca4 !important;
+    border-bottom: 1px solid #b1aca4 !important;
+}
+
+
+#data-content .table tbody tr:nth-child(even) td {
+    background-color: #faeedd !important;
+    color: #4a2711 !important;
+    padding: 12px;
+    border-top: 1px solid #b1aca4 !important;
+    border-bottom: 1px solid #b1aca4 !important;
+}
+
+
+#about-content .card{
+    margin-top: 60px;
+}
+
+#about-content .card-header {
+    background-color: #5c3a21 !important; 
+    border-bottom: 2px solid #4a2711 !important;
+}
+
+
+#nav-home:hover {
+    background-color: lightgreen !important;
+    color: #000000 !important;
+}
+
+
+#nav-data:hover {
+    background-color: red !important;
+    color: #000000 !important;
+}
+
+
+.navbar-nav #nav-about:hover {
+    background-color: aqua !important;
+    color: #000000 !important;
+}
